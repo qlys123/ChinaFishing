@@ -13,3 +13,7 @@
 安装只需下载上方的启动器。其余游戏包和版本清单由启动器自动获取。
 
 [查看发行记录](https://github.com/qlys123/ChinaFishing/releases)
+
+## 许可协议
+
+本项目的原创内容采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](./LICENSE)。第三方组件和素材仍遵循各自的许可条款。
